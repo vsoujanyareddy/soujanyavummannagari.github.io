@@ -2,7 +2,7 @@
   "pageTitle": "Soujanya Vummannagari – Cloud-Native Architect & Delivery Leader",
   "navLogo": "Soujanya V.",
   "hero": {
-    "eyebrow": "Cloud-Native Architect & Delivery Leader",
+    "eyebrow": "Cloud-Native Architect & Enterprise Product Specialist</",
     "nameHtml": "Soujanya<br/>Vummannagari",
     "title": "Senior Technical Delivery Manager · Endava Solutions",
     "tagline": "20+ years transforming Fortune-level enterprises through cloud-native architecture, zero-downtime migrations, and automation-driven modernization — delivering millions in documented savings across healthcare, insurance & financial services.",
@@ -10,8 +10,7 @@
       "IEEE Senior Member",
       "PMP Certified",
       "AWS · OpenShift · FHIR",
-      "Titan Innovation Awards – Gold",
-      "EB-1A Extraordinary Ability"
+      "Fellowships"
     ],
     "linkedinUrl": "https://www.linkedin.com/in/soujanya-v"
   },
@@ -19,6 +18,7 @@
     "intro": "Open to conversations on enterprise modernization, cloud architecture, research collaboration, and speaking opportunities.",
     "linkedinUrl": "https://www.linkedin.com/in/soujanya-v",
     "email": "vsoujanya.ai@gmail.com"
+    "email": "v.soujanya@ieee.org"
   },
-  "footerHtml": "&copy; 2026 Soujanya Vummannagari · Cloud-Native Architect &amp; Enterprise Delivery Leader"
+  "footerHtml": "&copy; 2026 Soujanya Vummannagari · Cloud-Native Architect &amp; Enterprise Product Specialist"
 }
