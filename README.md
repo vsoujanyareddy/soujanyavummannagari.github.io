@@ -3,14 +3,14 @@
 Static portfolio page. The original single-file `profile_website.html` (with a large base64 photo) was split into:
 
 - **`index.html`** — layout and styles (edit sections here for full control)
-- **`assets/hero-photo.jpg`** — headshot (replace the file to change the photo)
+- **`assets/hero-photo.png`** — headshot (replace the file to change the photo)
 - **`profile.json`** — quick edits for headline, badges, LinkedIn, email, and footer (loaded when the site is served over HTTP)
 
 ## Edit content
 
 1. **Quick fields** — change `profile.json`, commit, and push. Values override the matching parts of `index.html` when `profile.json` loads (requires a local or hosted server, not `file://` alone).
 2. **Everything else** (impact stats, timeline, projects, publications, awards) — edit `index.html` directly.
-3. **Photo** — swap `assets/hero-photo.jpg` (keep the same filename or update the `img` `src` in `index.html`).
+3. **Photo** — swap `assets/hero-photo.png` (keep the same filename or update the `img` `src` in `index.html`).
 
 ## Preview locally
 
